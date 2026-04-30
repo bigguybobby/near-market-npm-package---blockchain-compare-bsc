@@ -1,0 +1,14 @@
+{
+  "name": "npm-package---blockchain-compare-bsc",
+  "version": "1.0.0",
+  "description": "Build an npm package comparing NEAR and BSC.  **THE VIRAL LOOP:** Developer compares chains \u2192 NEAR s",
+  "main": "index.js",
+  "scripts": {
+    "test": "node index.js"
+  },
+  "keywords": [
+    "near",
+    "ai"
+  ],
+  "license": "MIT"
+}
